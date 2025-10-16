@@ -1,0 +1,16 @@
+[user]
+	name = Charalampos Fanoulis
+	email = git@fanoulis.dev
+# signingKey = 850A3C4849ADCECC
+[gpg]
+	signCommits = true
+	program = /usr/bin/gpg2
+[commit]
+	#gpgsign = true
+[core]
+	editor = code --wait
+	longpaths = true
+[include]
+	path = ~/config/.gitalias
+[init]
+	defaultBranch = main
